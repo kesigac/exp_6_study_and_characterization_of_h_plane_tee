@@ -52,6 +52,8 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 ---
 
 ## Observation
+<img width="1280" height="882" alt="image" src="https://github.com/user-attachments/assets/858f943c-3936-443e-b200-c8f883397537" />
+
 
 *(Include your own table relevant to the experiment.)*
 
@@ -66,5 +68,6 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 * Do not look directly into an open waveguide.
 
 ## Result
+<img width="1280" height="483" alt="image" src="https://github.com/user-attachments/assets/f516c9b8-604a-4957-aa64-a06805aa4e1c" />
 
 The characteristics of the H-plane tee were studied.
